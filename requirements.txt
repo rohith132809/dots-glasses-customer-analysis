@@ -1,0 +1,20 @@
+# Python Dependencies for Dots Glasses Customer Analysis
+
+# Data manipulation and analysis
+pandas>=1.3.0
+numpy>=1.21.0
+
+# Data visualization
+matplotlib>=3.4.0
+seaborn>=0.11.0
+
+# Excel file handling
+openpyxl>=3.0.0
+
+# Jupyter notebook
+jupyter>=1.0.0
+ipykernel>=6.0.0
+
+# Additional utilities
+scipy>=1.7.0
+scikit-learn>=1.0.0
